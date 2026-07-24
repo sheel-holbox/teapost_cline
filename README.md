@@ -67,3 +67,14 @@ Open **http://localhost:3000** in a browser.
 ## 📄 License
 
 MIT
+
+---
+
+## 🤖 Generation Info
+
+| Attribute | Value |
+|-----------|-------|
+| **Model** | DeepSeek V4 Flash (medium) |
+| **Token Count** | 35,614 |
+| **Cost** | $0.03 |
+
